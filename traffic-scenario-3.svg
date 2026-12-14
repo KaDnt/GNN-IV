@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Traffic scenario 3 — river bend</title><desc id="desc">Cargo vessels navigate a pronounced river bend, with one vessel following the curve and another approaching from the opposite direction.</desc>
+<defs>
+ <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9dce8"/><stop offset="1" stop-color="#6eaec7"/></linearGradient>
+ <pattern id="land" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 28L28 0" stroke="#d8e1d5" stroke-width="1"/></pattern>
+ <marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6" fill="#163b59"/></marker>
+ <g id="ship"><path d="M-44 -13H30L46 0L30 13H-44L-51 0Z" fill="#fff" stroke="#173b56" stroke-width="3"/><rect x="-18" y="-9" width="27" height="18" rx="2" fill="#e5a44c" stroke="#173b56" stroke-width="2"/><path d="M14 -9V9" stroke="#173b56" stroke-width="2"/></g>
+</defs>
+<rect width="1200" height="620" fill="#e8eee6"/><rect width="1200" height="620" fill="url(#land)"/>
+<path d="M-100 135C150 135 180 480 490 480S800 145 1060 185S1190 330 1300 330" fill="none" stroke="#7fae8a" stroke-width="260" opacity=".42" stroke-linecap="round"/><path d="M-100 135C150 135 180 480 490 480S800 145 1060 185S1190 330 1300 330" fill="none" stroke="url(#water)" stroke-width="190" stroke-linecap="round"/><path d="M-100 135C150 135 180 480 490 480S800 145 1060 185S1190 330 1300 330" fill="none" stroke="#eaf7fa" stroke-width="3" stroke-dasharray="14 12"/>
+<path d="M190 180C210 300 290 410 430 440" fill="none" stroke="#163b59" stroke-width="4" marker-end="url(#arr)"/><path d="M1030 230C900 220 810 330 740 425" fill="none" stroke="#163b59" stroke-width="4" marker-end="url(#arr)"/><use href="#ship" transform="translate(285 330) rotate(58)"/><use href="#ship" transform="translate(875 300) rotate(130)"/>
+<g font-family="Arial,sans-serif" fill="#18384e"><text x="42" y="52" font-size="27" font-weight="700">TRAFFIC SCENARIO 3 — RIVER BEND</text><text x="42" y="82" font-size="16">Illustrative vessel positions and movement directions · not real AIS data</text></g>
+<g font-family="Arial" font-size="18" fill="#18384e"><text x="105" y="245">Vessel A</text><text x="930" y="360">Vessel B</text><text x="475" y="535" font-size="20" font-weight="700">Curved fairway</text></g>
+<g transform="translate(925 515)"><rect width="235" height="66" rx="10" fill="#fff" opacity=".92" stroke="#8ba9b5"/><path d="M18 22H72" stroke="#163b59" stroke-width="4" marker-end="url(#arr)"/><text x="88" y="27" font-family="Arial" font-size="15" fill="#18384e">Travel direction</text><use href="#ship" transform="translate(43 49) scale(.34)"/><text x="88" y="54" font-family="Arial" font-size="15" fill="#18384e">Cargo vessel</text></g>
+</svg>
