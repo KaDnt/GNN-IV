@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative river traffic scenario</title>
+  <desc id="desc">Aerial-style schematic of a winding river with several cargo vessels, directional arrows, banks, and navigation markers.</desc>
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8dce8"/><stop offset="1" stop-color="#75b6ce"/></linearGradient>
+    <pattern id="land" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 26L26 0" stroke="#d7dfd2" stroke-width="1"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#163b59"/></marker>
+    <g id="ship"><path d="M-40 -12H30L43 0L30 12H-40L-48 0Z" fill="#f8fafc" stroke="#173b56" stroke-width="3"/><rect x="-18" y="-8" width="26" height="16" rx="2" fill="#e2a34b" stroke="#173b56" stroke-width="2"/><path d="M12 -8V8" stroke="#173b56" stroke-width="2"/></g>
+  </defs>
+  <rect width="1200" height="620" fill="#e8eee6"/><rect width="1200" height="620" fill="url(#land)"/>
+  <path d="M-80 120C150 40 270 250 470 210S760 70 920 180S1090 390 1280 320L1280 520C1080 590 1000 420 850 390S600 530 410 470S170 300 -80 390Z" fill="#7fae8a" opacity=".45"/>
+  <path d="M-80 120C150 40 270 250 470 210S760 70 920 180S1090 390 1280 320L1280 520C1080 590 1000 420 850 390S600 530 410 470S170 300 -80 390Z" fill="url(#water)" stroke="#4d91aa" stroke-width="5"/>
+  <path d="M-30 255C170 170 280 350 470 315S760 185 920 285S1090 470 1230 420" fill="none" stroke="#eaf7fa" stroke-width="3" stroke-dasharray="14 12"/>
+  <path d="M110 215C235 180 300 292 425 288" fill="none" stroke="#163b59" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M650 250C790 175 880 220 1000 335" fill="none" stroke="#163b59" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M1050 430C900 390 820 360 720 405" fill="none" stroke="#163b59" stroke-width="4" marker-end="url(#arrow)"/>
+  <use href="#ship" transform="translate(250 248) rotate(12)"/><use href="#ship" transform="translate(540 286) rotate(-13)"/>
+  <use href="#ship" transform="translate(835 275) rotate(24)"/><use href="#ship" transform="translate(930 415) rotate(190)"/>
+  <g fill="#fff" stroke="#315d70" stroke-width="2"><circle cx="170" cy="165" r="9"/><circle cx="430" cy="370" r="9"/><circle cx="720" cy="165" r="9"/><circle cx="1080" cy="360" r="9"/></g>
+  <g font-family="Arial,sans-serif" fill="#18384e"><text x="42" y="52" font-size="26" font-weight="700">RIVER TRAFFIC — SCHEMATIC</text><text x="42" y="82" font-size="16">Illustrative vessel positions and movement directions · not real AIS data</text><text x="70" y="575" font-size="17">River bank</text><text x="1010" y="575" font-size="17">River bank</text></g>
+  <g transform="translate(940 48)"><rect width="218" height="74" rx="10" fill="#fff" opacity=".9" stroke="#8ba9b5"/><path d="M18 25H75" stroke="#163b59" stroke-width="4" marker-end="url(#arrow)"/><text x="88" y="30" font-family="Arial,sans-serif" font-size="15" fill="#18384e">Direction of travel</text><use href="#ship" transform="translate(45 55) scale(.38)"/><text x="88" y="60" font-family="Arial,sans-serif" font-size="15" fill="#18384e">Cargo vessel</text></g>
+</svg>
